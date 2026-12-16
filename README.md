@@ -2,9 +2,9 @@
 
 面向中文文档的知识库检索与问答系统。项目将多格式文档解析为统一结构，结合向量检索、关键词检索与可选重排序生成回答，并提供可定位的来源引用、结构化原文预览和检索过程追踪。
 
-**[▶ 查看功能演示（56 秒，普通话）](docs/media/rag-demo.mp4)** · [下载视频（8.2 MB）](docs/media/rag-demo.mp4?raw=true) · [中文字幕](docs/media/rag-demo.srt)
+**功能演示（56 秒，普通话）** · [下载视频（8.2 MB）](docs/media/rag-demo.mp4?raw=true) · [中文字幕](docs/media/rag-demo.srt)
 
-[![中文本地知识库 RAG 功能演示：查询上传接口的文件大小限制和错误码，并核对引用原文](docs/media/rag-demo.png)](docs/media/rag-demo.mp4)
+https://github.com/user-attachments/assets/5344d1fc-5039-4e18-94e5-8489ced312a3
 
 演示以 `POST /api/upload` 为例，展示文档入库、混合检索、引用定位和检索追踪。片中使用独立的示例文档库，通过演示专用的本地模型接口摘录原文作答。
 
